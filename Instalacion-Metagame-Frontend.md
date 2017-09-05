@@ -1,5 +1,5 @@
 # Instalación Metagame-Frontend
-## 1. Prerrequisitos
+## 1. Prerequisitos
 Para ejecutar el Metagame-Frontend es necesario tener instalado:
 * NodeJS (Versión 6 o superior)
 * NPM (Versión 3 o superior)
